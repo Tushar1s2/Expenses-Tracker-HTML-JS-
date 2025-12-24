@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Expense Tracker</h1>
+    <section class="summary">
+        <div class="Total-Balance">
+            <h2>Total Balance</h2>
+            <p id="balance">0</p>
+        </div>
+
+        <div class="Income">
+            <h2>Total Income</h2>
+            <p id="income">0</p>
+        </div>
+
+        <div class="Expense">
+            <h2>Expense</h2>
+            <p id="expense">0</p>
+
+        </div>
+    </section>
+
+    <section class="Transaction-Form">
+        <H2>Transaction Form</H2>
+        <input placeholder="Enter expense" type="text" id="inp1">
+        <input placeholder="Enter amount" type="number" id="inp2">
+        <button class="submit">Submit</button>
+    </section>
+
+    <section class="Transaction-List">
+        <h2>History</h2>
+
+            <ul id="list">
+            </ul>
+    </section>
+    <script src="app.js"></script>
+</body>
+</html>
